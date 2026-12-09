@@ -1,0 +1,184 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+h1 {
+    color: #4b59a5;
+    font-size: 34px;
+}
+
+.subtitle {
+    font-size: 19px;
+    color: #666;
+}
+
+.top-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #444;
+}
+
+.progress-container {
+    width: 100%;
+    height: 14px;
+    background: #eeeeee;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #62c98b;
+    transition: width 0.3s;
+}
+
+#instruction {
+    color: #333;
+    font-size: 26px;
+    margin: 25px 0;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 14px 22px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.controls button:first-child {
+    background: #d8edff;
+    color: #245b8c;
+}
+
+#mute-button {
+    background: #ffe6cf;
+    color: #8a4d16;
+}
+
+.writing-area {
+    background: #fffdf1;
+    border: 3px dashed #e6c96d;
+    border-radius: 20px;
+    padding: 12px;
+}
+
+.hint {
+    color: #777;
+    font-size: 16px;
+}
+
+canvas {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: auto;
+    background: white;
+    border: 2px solid #eeeeee;
+    border-radius: 15px;
+    touch-action: none;
+    cursor: crosshair;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.clear-button {
+    background: #ffe4b5;
+    color: #80551a;
+}
+
+.next-button {
+    background: #62c98b;
+    color: white;
+}
+
+#feedback {
+    color: #4b59a5;
+    font-size: 18px;
+    min-height: 25px;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#final-screen {
+    padding: 25px;
+}
+
+#final-screen h1 {
+    color: #32a66a;
+}
+
+#final-screen p {
+    font-size: 20px;
+}
+
+#final-screen button {
+    background: #62c98b;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .game-container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    #instruction {
+        font-size: 22px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+}

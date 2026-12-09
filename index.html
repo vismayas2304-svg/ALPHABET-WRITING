@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alphabet Writing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>🔤 Alphabet Writing</h1>
+        <p class="subtitle">Let's learn to write ABC!</p>
+
+        <div class="top-info">
+            <span id="letter-count">Letter 1 of 26</span>
+            <span id="score">Completed: 0</span>
+        </div>
+
+        <div class="progress-container">
+            <div id="progress"></div>
+        </div>
+
+        <h2 id="instruction">Trace the letter A!</h2>
+
+        <div class="controls">
+            <button onclick="speakLetter()">🔊 Listen Again</button>
+            <button onclick="toggleMute()" id="mute-button">
+                🔇 Mute
+            </button>
+        </div>
+
+        <div class="writing-area">
+            <p class="hint">Trace the dotted letter below 👇</p>
+
+            <canvas id="writing-canvas" width="600" height="300"></canvas>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="clearCanvas()" class="clear-button">
+                🧹 Clear
+            </button>
+
+            <button onclick="nextLetter()" class="next-button">
+                Next Letter ➡️
+            </button>
+        </div>
+
+        <p id="feedback">Use your finger or mouse to trace!</p>
+
+        <div id="final-screen" class="hidden">
+            <h1>🎉 Amazing Work!</h1>
+            <h2>You completed all 26 letters!</h2>
+            <p>You are an amazing learner!</p>
+
+            <button onclick="restartGame()">Play Again 🔄</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
